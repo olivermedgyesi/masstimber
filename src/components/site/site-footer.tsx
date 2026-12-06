@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { SocialLinks } from "@/components/site/social-links";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -30,6 +31,7 @@ export function SiteFooter() {
               Mass timber installation for general contractors across BC and the
               Pacific Northwest.
             </p>
+            <SocialLinks className="mt-6 text-seashell/70" />
           </div>
 
           <div className="grid gap-10 sm:grid-cols-2">

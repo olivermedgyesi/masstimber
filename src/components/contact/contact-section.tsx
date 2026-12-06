@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Section } from "@/components/site/section";
 import { SectionHeading } from "@/components/site/section-heading";
 import { ContactForm } from "@/components/contact/contact-form";
+import { SocialLinks } from "@/components/site/social-links";
 
 const EMAIL: string | null = "info@contechconstructionltd.com";
 const OFFICE_HOURS: string | null = "7:00 am to 5:00 pm";
@@ -67,6 +68,10 @@ export function ContactSection() {
             {OFFICE_HOURS ? (
               <DetailRow label="Office hours">{OFFICE_HOURS}</DetailRow>
             ) : null}
+
+            <DetailRow label="Follow">
+              <SocialLinks className="mt-1 text-nero" />
+            </DetailRow>
           </dl>
         </aside>
       </div>
